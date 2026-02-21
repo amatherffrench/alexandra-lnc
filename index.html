@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Case Clarity Legal Nurse Consulting</title>
+  <meta name="description" content="Case Clarity Legal Nurse Consulting — medical record review, chronologies, and summaries for legal teams. Fully online, confidential, and fast turnaround." />
+
+  <style>
+    :root{
+      --navy:#0B1F3A;
+      --teal:#1AA6A6;
+      --bg:#FFFFFF;
+      --soft:#F4F6F8;
+      --text:#0f172a;
+      --muted:#475569;
+      --card:#ffffff;
+      --border:#e5e7eb;
+      --shadow: 0 10px 25px rgba(2, 6, 23, .08);
+      --radius: 18px;
+      --max: 1100px;
+    }
+
+    *{box-sizing:border-box}
+
+    html{scroll-behavior:smooth}
+
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:var(--bg);
+      line-height:1.5;
+    }
+
+    a{color:inherit; text-decoration:none}
+
+    .wrap{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:0 20px;
+    }
+
+    /* Top Navigation */
+    .topbar{
+      position:sticky;
+      top:0;
+      z-index:20;
+      background:rgba(255,255,255,.92);
+      backdrop-filter:saturate(180%) blur(10px);
+      border-bottom:1px solid var(--border);
+    }
+
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:14px 0;
+      gap:12px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      font-weight:900;
+      letter-spacing:.2px;
+      color:var(--navy);
+    }
+
+    .brand img.logo-icon{
+      height:38px;
+      width:auto;
+      display:block;
+    }
+
+    .links{
+      display:flex;
+      gap:16px;
+      align-items:center;
+    }
+
+    .links a{
+      color:var(--muted);
+      font-weight:700;
+      font-size:14px;
+    }
+
+    .links a:hover{color:var(--navy)}
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:10px 14px;
+      border-radius:999px;
+      font-weight:800;
+      border:1px solid var(--border);
+      background:var(--bg);
+      box-shadow:0 1px 0 rgba(0,0,0,.02);
+      cursor:pointer;
+    }
+
+    .btn.primary{
+      background:var(--navy);
+      color:white;
+      border-color:transparent;
+    }
+
+    .btn.primary:hover{opacity:.95}
+
+    .btn.ghost:hover{background:var(--soft)}
+
+    /* Hero */
+    header.hero{
+      padding:64px 0 28px;
+      background:linear-gradient(180deg, var(--soft), rgba(244,246,248,0));
+      border-bottom:1px solid var(--border);
+    }
+
+    .hero-grid{
+      display:grid;
+      gap:22px;
+      grid-template-columns: 1.2fr .8fr;
+      align-items:start;
+    }
+
+    .hero-logo{
+      margin-bottom:14px;
+    }
+
+    .hero-logo img.logo-full{
+      height:44px;
+      width:auto;
+      display:block;
+    }
+
+    h1{
+      margin:0 0 10px;
+      font-size:44px;
+      line-height:1.05;
+      color:var(--navy);
+      letter-spacing:-.5px;
+    }
+
+    .sub{
+      margin:0 0 18px;
+      color:var(--muted);
+      font-size:18px;
+      max-width:58ch;
+    }
+
+    .cta{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin:18px 0 10px;
+    }
+
+    .trust{
+      color:var(--muted);
+      font-size:13px;
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+
+    .panel{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow:var(--shadow);
+    }
+
+    .panel h3{
+      margin:0 0 8px;
+      color:var(--navy);
+      font-size:16px;
+    }
+
+    .panel p{
+      margin:0;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    section{padding:46px 0}
+
+    .sec-head{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap:14px;
+      margin-bottom:18px;
+    }
+
+    .sec-head h2{
+      margin:0;
+      font-size:28px;
+      color:var(--navy);
+      letter-spacing:-.2px;
+    }
+
+    .sec-head .hint{
+      margin:0;
+      color:var(--muted);
+      font-size:14px;
+      max-width:60ch;
+    }
+
+    .grid3{
+      display:grid;
+      grid-template-columns:repeat(3, 1fr);
+      gap:14px;
+    }
+
+    .grid2{
+      display:grid;
+      grid-template-columns:repeat(2, 1fr);
+      gap:14px;
+    }
+
+    .card{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:18px;
+    }
+
+    .card h3{
+      margin:0 0 6px;
+      font-size:16px;
+      color:var(--navy);
+    }
+
+    .card p{
+      margin:0;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    /* Steps */
+    .steps{counter-reset: step}
+
+    .step{
+      position:relative;
+      padding-left:44px;
+    }
+
+    .step:before{
+      counter-increment: step;
+      content: counter(step);
+      position:absolute;
+      left:0;
+      top:0;
+      width:32px;
+      height:32px;
+      display:grid;
+      place-items:center;
+      border-radius:12px;
+      background:var(--navy);
+      color:white;
+      font remember;
+      font-weight:900;
+    }
+
+    /* FAQ */
+    .faq details{
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:14px 16px;
+      background:var(--card);
+    }
+
+    .faq summary{
+      cursor:pointer;
+      font-weight:900;
+      color:var(--navy);
+      list-style:none;
+    }
+
+    .faq summary::-webkit-details-marker{display:none}
+
+    .faq p{
+      margin:10px 0 0;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    /* CTA Band */
+    .cta-band{
+      background:var(--navy);
+      color:white;
+      border-radius:calc(var(--radius) + 6px);
+      padding:24px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+      flex-wrap:wrap;
+    }
+
+    .cta-band h3{
+      margin:0;
+      font-size:20px;
+    }
+
+    .cta-band p{
+      margin:6px 0 0;
+      opacity:.9;
+    }
+
+    .cta-band .btn.primary{
+      background:var(--teal);
+      border-color:transparent;
+    }
+
+    /* Form */
+    form{
+      display:grid;
+      gap:12px;
+    }
+
+    label{
+      font-size:13px;
+      color:var(--muted);
+      font-weight:800;
+    }
+
+    input, select, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius:14px;
+      border:1px solid var(--border);
+      font:inherit;
+      background:white;
+    }
+
+    textarea{
+      min-height:120px;
+      resize:vertical;
+    }
+
+    .form-grid{
+      display:grid;
+      grid-template-columns:repeat(2, 1fr);
+      gap:12px;
+    }
+
+    .small{
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    footer{
+      padding:26px 0 40px;
+      border-top:1px solid var(--border);
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    /* Responsive */
+    @media (max-width: 920px){
+      .hero-grid{grid-template-columns:1fr}
+      h1{font-size:36px}
+      .grid3{grid-template-columns:1fr}
+      .grid2{grid-template-columns:1fr}
+      .form-grid{grid-template-columns:1fr}
+      .links{display:none}
+      .brand img.logo-icon{height:34px}
+      .hero-logo img.logo-full{height:38px}
+    }
+  </style>
+</head>
+
+<body id="top">
+
+  <!-- NAV -->
+  <div class="topbar">
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="#top">
+          <img class="logo-icon" src="case-clarity-icon.png" alt="Case Clarity Logo Icon" />
+          <div style="display:flex; flex-direction:column; line-height:1.1;">
+            <span style="font-weight:900; letter-spacing:.2px; color:var(--navy);">
+              Case Clarity
+            </span>
+            <span style="font-size:12px; color:var(--muted); font-weight:800;">
+              Legal Nurse Consulting
+            </span>
+          </div>
+        </a>
+
+        <div class="links">
+          <a href="#services">Services</a>
+          <a href="#how">How it works</a>
+          <a href="#about">About</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <a class="btn primary" href="#contact">Request a Quote</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-logo">
+            <img class="logo-full" src="case-clarity-logo.png" alt="Case Clarity Legal Nurse Consulting" />
+          </div>
+
+          <h1>Medical clarity for stronger cases.</h1>
+
+          <p class="sub">
+            I help legal teams turn complex medical records into clear timelines, plain-language summaries,
+            and case-ready insight — delivered fast, fully online, and with clinical precision.
+          </p>
+
+          <div class="cta">
+            <a class="btn primary" href="#contact">Request a Quote</a>
+            <a class="btn ghost" href="#contact">Book a Call</a>
+          </div>
+
+          <div class="trust">
+            <span>Confidential</span> •
+            <span>Reliable turnaround</span> •
+            <span>Organized deliverables</span> •
+            <span>Remote / online</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>What you’ll get</h3>
+          <p>Clean, easy-to-reference documents built for legal workflow: record review findings, chronologies, summaries, and missing-record checklists.</p>
+
+          <div style="height:12px"></div>
+
+          <h3>Typical turnaround</h3>
+          <p>Most projects: 3–7 business days. Rush options available.</p>
+
+          <div style="height:12px"></div>
+
+          <h3>Response time</h3>
+          <p>Quotes and next steps within 24 hours after intake.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- WHO I HELP -->
+  <section id="clients">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Who I help</h2>
+        <p class="hint">Built for busy legal teams who need fast, clear clinical interpretation.</p>
+      </div>
+
+      <div class="grid3">
+        <div class="card">
+          <h3>Attorneys</h3>
+          <p>Clear clinical insight to support strategy, damages, and causation questions.</p>
+        </div>
+
+        <div class="card">
+          <h3>Paralegals & Legal Assistants</h3>
+          <p>Organized timelines and missing-record checklists that save hours of review time.</p>
+        </div>
+
+        <div class="card">
+          <h3>Firms & Insurance Teams</h3>
+          <p>Objective, defensible summaries and chronologies that are easy to reference.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" style="background:var(--soft)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Services</h2>
+        <p class="hint">Choose exactly what you need — or request a quote and I’ll recommend the best option.</p>
+      </div>
+
+      <div class="grid3">
+        <div class="card">
+          <h3>Medical Record Review</h3>
+          <p>Key findings, clinical red flags, strengths/weaknesses, and clear case-relevant insight.</p>
+        </div>
+
+        <div class="card">
+          <h3>Medical Chronology + Timeline</h3>
+          <p>Date-by-date timeline of events, providers, treatments, testing, and outcomes.</p>
+        </div>
+
+        <div class="card">
+          <h3>Medical Summary (Plain Language)</h3>
+          <p>Courtroom-friendly summaries that simplify complex charts into a clean narrative.</p>
+        </div>
+
+        <div class="card">
+          <h3>Missing Records Checklist</h3>
+          <p>Identify gaps quickly and know what to request next to complete the file.</p>
+        </div>
+
+        <div class="card">
+          <h3>Literature / Guideline Support (Optional)</h3>
+          <p>Relevant clinical references and brief synthesis to support standards-of-care context.</p>
+        </div>
+
+        <div class="card">
+          <h3>Not sure what you need?</h3>
+          <p>Send an intake request and I’ll reply within 24 hours with recommended scope and quote.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>How it works</h2>
+        <p class="hint">Simple, fast, and fully online.</p>
+      </div>
+
+      <div class="grid3 steps">
+        <div class="card step">
+          <h3>Submit intake</h3>
+          <p>Send your case details using the contact form (use secure methods for sensitive files).</p>
+        </div>
+
+        <div class="card step">
+          <h3>Scope + quote</h3>
+          <p>You’ll receive a clear scope, quote, and turnaround time within 24 hours.</p>
+        </div>
+
+        <div class="card step">
+          <h3>Delivery</h3>
+          <p>You receive organized deliverables: summaries, timelines, findings, and next steps.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" style="background:var(--soft)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>About</h2>
+        <p class="hint">Clinical expertise, translated into clear, usable legal support.</p>
+      </div>
+
+      <div class="grid2">
+        <div class="card">
+          <h3>Hi, I’m Alexandra Ffrench.</h3>
+          <p>
+            I provide remote medical record review and case support services for legal professionals.
+            My focus is turning complex documentation into clear, actionable insight — so you can move cases forward with confidence.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>What you can expect</h3>
+          <p>
+            Clear communication • Organized deliverables • Objective reporting • Confidential handling • Fast turnaround options
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>FAQ</h2>
+        <p class="hint">Quick answers to common questions.</p>
+      </div>
+
+      <div class="grid2 faq">
+        <details open>
+          <summary>How fast can you deliver?</summary>
+          <p>Most projects are completed within 3–7 business days. Rush options may be available depending on scope.</p>
+        </details>
+
+        <details>
+          <summary>Do you offer flat-rate pricing?</summary>
+          <p>Smaller projects may be flat-rate. Larger record sets are quoted based on file size and deliverables.</p>
+        </details>
+
+        <details>
+          <summary>Do you handle sensitive records?</summary>
+          <p>Yes. Confidentiality is a priority. Use secure methods for sharing sensitive files and information.</p>
+        </details>
+
+        <details>
+          <summary>What do you deliver?</summary>
+          <p>Depending on the service: medical summaries, chronologies, findings, missing-record checklists, and optional literature support.</p>
+        </details>
+      </div>
+
+      <div style="height:18px"></div>
+
+      <div class="cta-band">
+        <div>
+          <h3>Ready to get clarity fast?</h3>
+          <p>Send an intake request and I’ll reply within 24 hours with next steps and a quote.</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap">
+          <a class="btn primary" href="#contact">Request a Quote</a>
+          <a class="btn" href="#contact">Book a Call</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Contact</h2>
+        <p class="hint">Submit your case details below. I’ll respond within 24 hours with scope, quote, and turnaround time.</p>
+      </div>
+
+      <!-- Replace action="#" with your form provider endpoint (Formspree, Basin, etc.) -->
+      <form class="card" action="#" method="post">
+        <div class="form-grid">
+          <div>
+            <label for="name">Full Name *</label>
+            <input id="name" name="name" required />
+          </div>
+          <div>
+            <label for="firm">Firm / Company Name</label>
+            <input id="firm" name="firm" />
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div>
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div>
+            <label for="phone">Phone (optional)</label>
+            <input id="phone" name="phone" />
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div>
+            <label for="caseType">Case Type</label>
+            <select id="caseType" name="caseType">
+              <option value="">Select…</option>
+              <option>Personal injury</option>
+              <option>Medical malpractice</option>
+              <option>Long-term disability</option>
+              <option>Wrongful death</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div>
+            <label for="deadline">Deadline / urgency</label>
+            <input id="deadline" name="deadline" placeholder="e.g., Needed by Feb 10" />
+          </div>
+        </div>
+
+        <div>
+          <label for="servicesNeeded">Services needed</label>
+          <input id="servicesNeeded" name="servicesNeeded" placeholder="e.g., Chronology + Summary + Missing records checklist" />
+        </div>
+
+        <div>
+          <label for="message">Case details *</label>
+          <textarea id="message" name="message" required placeholder="Brief overview, record size (if known), what you want delivered, and any key questions."></textarea>
+        </div>
+
+        <button class="btn primary" type="submit">Send Request</button>
+        <p class="small">Confidentiality respected. Use secure methods for sharing sensitive files and information.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap">
+      <div style="display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap">
+        <div>
+          <strong style="color:var(--navy)">Case Clarity Legal Nurse Consulting</strong><br />
+          Medical record review • Chronologies • Summaries (Remote / Online)
+        </div>
+        <div>
+          <div>Email: your@email.com</div>
+          <div>Phone: optional</div>
+        </div>
+      </div>
+
+      <div style="margin-top:12px">
+        Disclaimer: Information on this website is for general informational purposes and does not constitute legal advice.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
